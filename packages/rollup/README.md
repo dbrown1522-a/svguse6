@@ -8,7 +8,7 @@ around [@svg-use/core](../core/README.md).
 First, install the plugin, and the default React wrapper:
 
 ```shell
-pnpm install --dev @svg-use/webpack
+pnpm install --dev @svg-use/rollup
 pnpm install @svg-use/react
 ```
 
@@ -83,10 +83,10 @@ export const Arrow = createThemedExternalSvg({ url, id });
 
 ## Worked example
 
-[Consult examples/vite-react for a worked example](/examples/webpack-react/)
-(vite uses rollup configuration). You can use this as a playground for
-understanding the transformations, as well as the different moving parts,
-isolated from your own application's configuration.
+[Consult examples/vite-react for a worked example](/examples/vite-react/) (vite
+uses rollup configuration). You can use this as a playground for understanding
+the transformations, as well as the different moving parts, isolated from your
+own application's configuration.
 
 ## Options
 
